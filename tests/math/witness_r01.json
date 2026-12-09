@@ -1,0 +1,337 @@
+{
+  "schema": "llm-kv-cas-witness/1",
+  "classification": "physical arithmetic witness; not GPU measurements",
+  "source_revision": "3649b66fa5ac447fc996ffabb2acd4f620c513a4",
+  "source_suite_sha256": "87546214f457560422a4fdf0bb95d214616cb8852330a8b07b91112242a5611d",
+  "predictions_sha256": "904478fdf91e4e35e2483762f609c6a6eec717930d52c70eaa4da7676e9cf827",
+  "acceptance_sha256": "d5931bf556346c2a534bd9a1465c9232ab420804f66a0db108156fe3368f42a3",
+  "handheld_pass": 65,
+  "desktop_pass": 65,
+  "case_values": [
+    {
+      "id": "C01",
+      "expression": "2+3",
+      "exact": "5"
+    },
+    {
+      "id": "C02",
+      "expression": "mod(17,8)",
+      "exact": "1"
+    },
+    {
+      "id": "C03",
+      "expression": "1/3+1/6",
+      "exact": "1/2"
+    },
+    {
+      "id": "G01",
+      "expression": "16*2*4",
+      "exact": "128"
+    },
+    {
+      "id": "G02",
+      "expression": "16*128*8/8",
+      "exact": "2048"
+    },
+    {
+      "id": "G03",
+      "expression": "16*128*4/8",
+      "exact": "1024"
+    },
+    {
+      "id": "G04",
+      "expression": "2*16*128+128",
+      "exact": "4224"
+    },
+    {
+      "id": "G05",
+      "expression": "2*16*256/2+128",
+      "exact": "4224"
+    },
+    {
+      "id": "G06",
+      "expression": "floor((4095+1-1)/4096)+1",
+      "exact": "1"
+    },
+    {
+      "id": "G07",
+      "expression": "floor((4095+2-1)/4096)+1",
+      "exact": "2"
+    },
+    {
+      "id": "G08",
+      "expression": "floor((128+4096-1)/4096)+1",
+      "exact": "2"
+    },
+    {
+      "id": "G09",
+      "expression": "floor((4096-1)/4096)+1",
+      "exact": "1"
+    },
+    {
+      "id": "G10",
+      "expression": "gcd(4224,4096)",
+      "exact": "128"
+    },
+    {
+      "id": "G11",
+      "expression": "4096/gcd(4224,4096)",
+      "exact": "32"
+    },
+    {
+      "id": "G12",
+      "expression": "1+(2176-gcd(2176,4096))/4096",
+      "exact": "3/2"
+    },
+    {
+      "id": "G13",
+      "expression": "1+(4224-gcd(4224,4096))/4096",
+      "exact": "2"
+    },
+    {
+      "id": "G14",
+      "expression": "1+(6272-gcd(6272,4096))/4096",
+      "exact": "5/2"
+    },
+    {
+      "id": "G15",
+      "expression": "1+(8320-gcd(8320,4096))/4096",
+      "exact": "3"
+    },
+    {
+      "id": "G16",
+      "expression": "1+(10368-gcd(10368,4096))/4096",
+      "exact": "7/2"
+    },
+    {
+      "id": "G17",
+      "expression": "1+(16512-gcd(16512,4096))/4096",
+      "exact": "5"
+    },
+    {
+      "id": "G18",
+      "expression": "1+(1152-gcd(1152,4096))/4096",
+      "exact": "5/4"
+    },
+    {
+      "id": "G19",
+      "expression": "1+(2176-gcd(2176,4096))/4096",
+      "exact": "3/2"
+    },
+    {
+      "id": "G20",
+      "expression": "1+(3200-gcd(3200,4096))/4096",
+      "exact": "7/4"
+    },
+    {
+      "id": "G21",
+      "expression": "1+(4224-gcd(4224,4096))/4096",
+      "exact": "2"
+    },
+    {
+      "id": "G22",
+      "expression": "1+(5248-gcd(5248,4096))/4096",
+      "exact": "9/4"
+    },
+    {
+      "id": "G23",
+      "expression": "1+(8320-gcd(8320,4096))/4096",
+      "exact": "3"
+    },
+    {
+      "id": "G24",
+      "expression": "1+(1*4224-gcd(4224,4096))/4096",
+      "exact": "2"
+    },
+    {
+      "id": "G25",
+      "expression": "1+(4*4224-gcd(4224,4096))/4096",
+      "exact": "163/32"
+    },
+    {
+      "id": "G26",
+      "expression": "1+(16*4224-gcd(4224,4096))/4096",
+      "exact": "559/32"
+    },
+    {
+      "id": "G27",
+      "expression": "1+(64*4224-gcd(4224,4096))/4096",
+      "exact": "2143/32"
+    },
+    {
+      "id": "G28",
+      "expression": "128/4224",
+      "exact": "1/33"
+    },
+    {
+      "id": "I01",
+      "expression": "2*16*128",
+      "exact": "4096"
+    },
+    {
+      "id": "I02",
+      "expression": "floor((4096+128+4095)/4096)",
+      "exact": "2"
+    },
+    {
+      "id": "I03",
+      "expression": "2*(1+min(1,floor(2/2)-floor(0/2))+min(1,floor(4/2)-floor(2/2))+min(1,floor(6/2)-floor(4/2))+min(1,floor(8/2)-floor(6/2))+min(1,floor(10/2)-floor(8/2))+min(1,floor(12/2)-floor(10/2))+min(1,floor(14/2)-floor(12/2)))",
+      "exact": "16"
+    },
+    {
+      "id": "I04",
+      "expression": "2*(1+min(1,floor(1/2)-floor(0/2))+min(1,floor(2/2)-floor(1/2))+min(1,floor(3/2)-floor(2/2))+min(1,floor(4/2)-floor(3/2))+min(1,floor(5/2)-floor(4/2))+min(1,floor(6/2)-floor(5/2))+min(1,floor(7/2)-floor(6/2)))",
+      "exact": "8"
+    },
+    {
+      "id": "I05",
+      "expression": "2*(1+min(1,floor(1/2)-floor(0/2))+min(1,floor(2/2)-floor(1/2))+min(1,floor(4/2)-floor(2/2))+min(1,floor(5/2)-floor(4/2))+min(1,floor(6/2)-floor(5/2))+min(1,floor(8/2)-floor(6/2))+min(1,floor(10/2)-floor(8/2)))",
+      "exact": "12"
+    },
+    {
+      "id": "I06",
+      "expression": "2*8-8*7/(64-1)",
+      "exact": "136/9"
+    },
+    {
+      "id": "I07",
+      "expression": "1-8/(2*8-8*7/(64-1))",
+      "exact": "8/17"
+    },
+    {
+      "id": "I08",
+      "expression": "4096*8",
+      "exact": "32768"
+    },
+    {
+      "id": "I09",
+      "expression": "4096/64",
+      "exact": "64"
+    },
+    {
+      "id": "I10",
+      "expression": "floor((2*4224-1)/4096)+1",
+      "exact": "3"
+    },
+    {
+      "id": "I11",
+      "expression": "0-1",
+      "exact": "-1"
+    },
+    {
+      "id": "I12",
+      "expression": "2^16",
+      "exact": "65536"
+    },
+    {
+      "id": "S01",
+      "expression": "8*1500",
+      "exact": "12000"
+    },
+    {
+      "id": "S02",
+      "expression": "7*1500+4*1500/5",
+      "exact": "11700"
+    },
+    {
+      "id": "S03",
+      "expression": "max(1200+800,2700)+800",
+      "exact": "3500"
+    },
+    {
+      "id": "S04",
+      "expression": "7*1500+1200+800",
+      "exact": "12500"
+    },
+    {
+      "id": "S05",
+      "expression": "max(8*1500,7*1500+1200+800)",
+      "exact": "12500"
+    },
+    {
+      "id": "S06",
+      "expression": "max(0,7*1500+1200+800-8*1500)",
+      "exact": "500"
+    },
+    {
+      "id": "S07",
+      "expression": "8*800/(8*1500)",
+      "exact": "8/15"
+    },
+    {
+      "id": "S08",
+      "expression": "1500-1200",
+      "exact": "300"
+    },
+    {
+      "id": "S09",
+      "expression": "max(0,800-(1500-1200))",
+      "exact": "500"
+    },
+    {
+      "id": "S10",
+      "expression": "1200+8*1800",
+      "exact": "15600"
+    },
+    {
+      "id": "S11",
+      "expression": "max(0,1200+8*1800-8*1500)",
+      "exact": "3600"
+    },
+    {
+      "id": "S12",
+      "expression": "8*1500+7*1500-(7*1500+1200+800)",
+      "exact": "10000"
+    },
+    {
+      "id": "S13",
+      "expression": "max(0,200-(1500-1200))",
+      "exact": "0"
+    },
+    {
+      "id": "M01",
+      "expression": "65536/16",
+      "exact": "4096"
+    },
+    {
+      "id": "M02",
+      "expression": "4096*32*8*128",
+      "exact": "134217728"
+    },
+    {
+      "id": "M03",
+      "expression": "4096*32*8*128/2^20",
+      "exact": "128"
+    },
+    {
+      "id": "M04",
+      "expression": "32*8*8*128/1024",
+      "exact": "256"
+    },
+    {
+      "id": "M05",
+      "expression": "2*128*16*8*128*2*32/2^20",
+      "exact": "256"
+    },
+    {
+      "id": "M06",
+      "expression": "65536*32*8*2*128/2^30",
+      "exact": "4"
+    },
+    {
+      "id": "M07",
+      "expression": "32*8*8",
+      "exact": "2048"
+    },
+    {
+      "id": "M08",
+      "expression": "32*8*8*4096/2^20",
+      "exact": "8"
+    },
+    {
+      "id": "M09",
+      "expression": "32*8*8*20",
+      "exact": "40960"
+    }
+  ]
+}
